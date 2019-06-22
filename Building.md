@@ -12,6 +12,13 @@ $ curl https://sh.rustup.rs -sSf | sh
 
 ## Compile
 
+Run the following commands to build Osgood:
+
+```shell
+$ cd js ; npm install ; cd ..
+$ cargo build
+```
+
 You can compile the project by running `cargo build`. This command compiles V8,
 which will likely take ~10-30 minutes on your machine. If you'd like to see
 V8's progress, run `cargo build -vv` instead.
